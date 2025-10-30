@@ -1,0 +1,11 @@
+<resources>
+    <color name="background_dark">#0E141B</color>
+    <color name="card_dark">#1C2331</color>
+    <color name="text_hint">#9FA6B2</color>
+    <color name="accent_blue">#5C6BF2</color>
+    <color name="button_gradient_start">#00C6FF</color>
+    <color name="button_gradient_end">#0072FF</color>
+    <color name="input_stroke">#2A2A2A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="spinner">#787B87</color>
+</resources>
